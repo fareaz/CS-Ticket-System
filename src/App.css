@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+
+.card-bg1 {
+  background-image: linear-gradient(to top left, #9e62f2de, #642ee3), url("./assets/vector1.png"), url("./assets/vector2 .png");
+  background-repeat: no-repeat;
+  background-position: right,left;
+background-blend-mode: overlay;
+}
+
+.card-bg2 {
+  background-image: linear-gradient(to left, #00827A, #54CF68), url("./assets/vector1.png"), url("./assets/vector2 .png");
+  background-repeat: no-repeat;
+  background-position:right,left; 
+  background-blend-mode: overlay
+}
